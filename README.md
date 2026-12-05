@@ -2,6 +2,10 @@
 
 A small native Windows command-line utility for displaying active paging files or creating an additional paging file in the running system.
 
+swapadd remains in practical use. Its legacy NMAKE recipe and native Windows interface dependencies should not be confused with a verified support matrix for every Windows version.
+
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Usage
 
 Run without arguments to display paging-file names, sizes, current usage, and peak usage, followed by physical-memory, registry-quota, and paged-pool information:
